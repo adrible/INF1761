@@ -21,11 +21,10 @@ Arquivos novos/alterados:
 - shaders/proj3/skybox.wgsl           (fundo com o cubemap)
 - tools/gerar_ambiente.py             (gera textures/ambiente.png)
 
-ANTES DE RODAR:
-  Copie os arquivos .msh da luminária (base_a, base_b, haste1, haste2,
-  haste3_a, haste3_b, cupula_a, cupula_b, lampada) do código-base da
-  disciplina para a pasta  meshes/luxor/  deste projeto.
-  Sem eles o programa roda, mas sem a luminária (aparece um aviso).
+LUMINÁRIA:
+  Se os arquivos .msh do código-base estiverem em meshes/luxor/, a
+  luminária usa o modelo original. Se não estiverem, ela é montada com
+  cubos e esferas, com a mesma hierarquia e a mesma animação.
 
 Execução (terminal na pasta python):
   py -m pip install -r ..\requirements.txt
