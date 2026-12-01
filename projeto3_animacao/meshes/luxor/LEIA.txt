@@ -1,1 +1,0 @@
-Opcional: coloque aqui os .msh da luminaria do codigo-base. Sem eles, a luminaria e feita com cubos e esferas.
