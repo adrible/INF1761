@@ -18,8 +18,8 @@ struct Global {
 }
 @group(0) @binding(0) var<uniform> global: Global;
 
-@group(3) @binding(0) var env_texture: texture_cube<f32>;
-@group(3) @binding(1) var env_sampler: sampler;
+@group(2) @binding(0) var env_texture: texture_cube<f32>;
+@group(2) @binding(1) var env_sampler: sampler;
 
 struct VertexOutput {
   @builtin(position) clip_position: vec4<f32>,
